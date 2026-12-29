@@ -10,8 +10,9 @@ const PAGES = [
 
 // ---- NEW: fill these in too, from your ERP login page's source (see previous message) ----
 const LOGIN_URL = 'https://pbscerp.siddharthaexam.in/auth/login';
-const LOGIN_ROLL_FIELD = '253337P';
-const LOGIN_PASSWORD_FIELD = '253337P';
+const LOGIN_ROLL_FIELD = '';
+
+const LOGIN_PASSWORD_FIELD = '';
 define('ADMIN_API_TOKEN', 'chandu@777');
 // -----------------------
 define('USE_WEBHOOK', true);
