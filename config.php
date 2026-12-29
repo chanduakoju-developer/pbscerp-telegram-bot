@@ -10,9 +10,9 @@ const PAGES = [
 
 // ---- NEW: fill these in too, from your ERP login page's source (see previous message) ----
 const LOGIN_URL = 'https://pbscerp.siddharthaexam.in/auth/login';
-const LOGIN_ROLL_FIELD = '';
-
-const LOGIN_PASSWORD_FIELD = '';
+if (!defined('LOGIN_URL') || LOGIN_URL === '' || !defined('LOGIN_ROLL_FIELD') || LOGIN_ROLL_FIELD === '' || !defined('LOGIN_PASSWORD_FIELD') || LOGIN_PASSWORD_FIELD === '') {
+    throw new Exception('ERP login config (LOGIN_URL, LOGIN_ROLL_FIELD, LOGIN_PASSWORD_FIELD) is missing from config.php.');
+}
 define('ADMIN_API_TOKEN', 'chandu@777');
 // -----------------------
 define('USE_WEBHOOK', true);
