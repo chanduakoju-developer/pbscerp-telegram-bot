@@ -15,5 +15,6 @@ if (!defined('LOGIN_URL') || LOGIN_URL === '' || !defined('LOGIN_ROLL_FIELD') ||
 }
 define('ADMIN_API_TOKEN', 'chandu@777');
 // -----------------------
-define('USE_WEBHOOK', true);
-define('WEBHOOK_SECRET', 'chandu_777');
+curl -X POST "https://api.telegram.org/bot<9273080162:AAHQf0GFuRtlfN6tJoVNLKvjVJlw0nun8N8>/setWebhook" \
+  -d "url=https://<pbscerp-telegram-bot>.onrender.com/" \
+  -d "secret_token=<chandu_777>"
