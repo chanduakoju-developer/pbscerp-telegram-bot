@@ -14,3 +14,5 @@ const LOGIN_ROLL_FIELD = '253337P';
 const LOGIN_PASSWORD_FIELD = '253337P';
 define('ADMIN_API_TOKEN', 'chandu@777');
 // -----------------------
+define('USE_WEBHOOK', true);
+define('WEBHOOK_SECRET', 'YOUR_SECRET');
